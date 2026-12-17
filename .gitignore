@@ -1,0 +1,15 @@
+target/
+.idea/
+*.iml
+out/
+.vscode/
+
+# Firma digital: el keystore y las contraseñas NO se suben
+*.jks
+*.keystore
+*.p12
+*.pfx
+# JRE copiado para el instalador (pesa mucho; va dentro del instalador)
+distribucion/jre/
+# El instalador compilado se publica en GitHub Releases, no en el repo
+distribucion/salida/
