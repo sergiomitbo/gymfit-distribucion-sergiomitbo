@@ -1,0 +1,13 @@
+﻿LICENCIA DE USO · GymFit Manager 1.0
+Copyright (c) 2026 Sergio Mitchell Bocero
+
+Este programa se ha desarrollado como trabajo académico del módulo
+Desarrollo de Interfaces (2.º DAM, MEDAC) para la cadena de gimnasios GymFit.
+
+1. Se permite instalar y usar GymFit Manager en los ordenadores de recepción
+   de los centros GymFit.
+2. No se permite vender ni redistribuir el programa sin permiso del autor.
+3. El programa se entrega "tal cual", sin garantía de ningún tipo. El autor no
+   se hace responsable de la pérdida de datos ni de otros daños derivados de su uso.
+
+Al pulsar "Acepto el acuerdo" confirmas que has leído y aceptas estas condiciones.
