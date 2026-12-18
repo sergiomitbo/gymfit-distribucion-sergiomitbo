@@ -1,0 +1,109 @@
+
+s       1673 Fri Dec 18 08:16:52 CET 2026 META-INF/MANIFEST.MF
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+        1542 Fri Dec 18 08:16:52 CET 2026 META-INF/GYMFIT.SF
+        1591 Fri Dec 18 08:16:52 CET 2026 META-INF/GYMFIT.DSA
+           0 Fri Dec 18 08:16:50 CET 2026 META-INF/
+           0 Fri Dec 18 08:16:46 CET 2026 es/
+           0 Fri Dec 18 08:16:46 CET 2026 es/medac/
+           0 Fri Dec 18 08:16:46 CET 2026 es/medac/sergiomitbo/
+           0 Fri Dec 18 08:16:48 CET 2026 es/medac/sergiomitbo/gymfit/
+           0 Fri Dec 18 08:16:50 CET 2026 META-INF/maven/
+           0 Fri Dec 18 08:16:50 CET 2026 META-INF/maven/es.medac.sergiomitbo/
+           0 Fri Dec 18 08:16:50 CET 2026 META-INF/maven/es.medac.sergiomitbo/gymfit-rediseno/
+sm      1808 Fri Dec 18 08:16:48 CET 2026 es/medac/sergiomitbo/gymfit/App.class
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm      2765 Fri Nov 13 10:49:08 CET 2026 es/medac/sergiomitbo/gymfit/estilos.css
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm       478 Fri Dec 18 08:16:48 CET 2026 es/medac/sergiomitbo/gymfit/Launcher.class
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm     14889 Fri Nov 13 12:01:08 CET 2026 es/medac/sergiomitbo/gymfit/main.fxml
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm      1833 Fri Dec 18 08:16:48 CET 2026 es/medac/sergiomitbo/gymfit/MainController$1.class
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm     23199 Fri Dec 18 08:16:48 CET 2026 es/medac/sergiomitbo/gymfit/MainController.class
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm      3290 Fri Dec 18 08:16:48 CET 2026 es/medac/sergiomitbo/gymfit/Socio.class
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm      3289 Tue Dec 15 12:44:42 CET 2026 META-INF/maven/es.medac.sergiomitbo/gymfit-rediseno/pom.xml
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+sm        71 Fri Dec 18 08:16:50 CET 2026 META-INF/maven/es.medac.sergiomitbo/gymfit-rediseno/pom.properties
+
+      >>> Signer
+      X.509, CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES
+      Signature algorithm: SHA256withDSA, 2048-bit key
+      [certificate is valid from 18/12/26, 8:16 to 18/12/27, 8:16]
+      [Invalid certificate chain: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target]
+
+
+  s = signature was verified 
+  m = entry is listed in manifest
+  k = at least one certificate was found in keystore
+
+- Signed by "CN=Sergio Mitchell Bocero, OU=2 DAM, O=MEDAC, C=ES"
+    Digest algorithm: SHA-384
+    Signature algorithm: SHA256withDSA, 2048-bit key
+
+jar verified.
+
+Warning: 
+This jar contains entries whose certificate chain is invalid. Reason: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+This jar contains entries whose signer certificate is self-signed.
+This jar contains signatures that do not include a timestamp. Without a timestamp, users may not be able to validate this jar after any of the signer certificates expire (as early as 2027-12-18).
+POSIX file permission and/or symlink attributes detected. These attributes are ignored when signing and are not protected by the signature.
+
+The signer certificate will expire on 2027-12-18.
